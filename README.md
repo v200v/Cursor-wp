@@ -1,36 +1,43 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 포트폴리오 사이트
 
-## Getting Started
+`docs/Ex_Portfolio.md`의 내용을 바탕으로 제작한 Next.js 기반 포트폴리오 사이트입니다.
 
-First, run the development server:
+## 기술 스택
+
+- Next.js (App Router)
+- TypeScript
+- Tailwind CSS
+
+## 주요 구성
+
+- `src/lib/resumeData.ts`: 포트폴리오 데이터 소스
+- `src/components/*`: 섹션별 UI 컴포넌트
+- `public/assets/*`: 프로젝트 섹션에 사용하는 이미지 에셋
+- `docs/Ex_Portfolio.md`: 원본 포트폴리오 문서
+
+## 로컬 실행
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+브라우저에서 `http://localhost:3000`으로 접속합니다.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 빌드
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+npm run build
+npm start
+```
 
-## Learn More
+## Vercel 배포
 
-To learn more about Next.js, take a look at the following resources:
+1. 저장소를 GitHub에 푸시합니다.
+2. [Vercel](https://vercel.com/)에서 **New Project**를 선택해 저장소를 연결합니다.
+3. Framework Preset은 `Next.js`를 사용합니다.
+4. 기본 Build Command(`npm run build`)와 Output 설정을 유지한 뒤 배포합니다.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## 문서 위치
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- 기존 `Ex_Portfolio.md`는 `docs/Ex_Portfolio.md`로 이동해 정리했습니다.
